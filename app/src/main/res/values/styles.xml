@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Style 1: TextView Identitas Nama Mahasiswa -->
+    <style name="StyleIdentityText">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">@dimen/text_size_medium</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+
+    <!-- Style 2: CheckBox Bagian Tubuh -->
+    <style name="StyleCheckBox">
+        <item name="android:textColor">@color/text_primary</item>
+        <item name="android:textSize">@dimen/text_size_normal</item>
+        <item name="android:paddingStart">@dimen/spacing_small</item>
+        <item name="android:paddingEnd">@dimen/spacing_small</item>
+        <item name="android:minHeight">@dimen/checkbox_min_height</item>
+        <item name="android:buttonTint">@color/checkbox_tint</item>
+    </style>
+
+    <!-- Style Tambahan: Subtext NIM Mahasiswa -->
+    <style name="StyleIdentitySubtext">
+        <item name="android:textColor">@color/text_secondary</item>
+        <item name="android:textSize">@dimen/text_size_normal</item>
+    </style>
+
+    <!-- Style Tambahan: Tombol Tampilkan Semua -->
+    <style name="StyleButtonShowAll">
+        <item name="android:textColor">@color/text_light</item>
+        <item name="android:textSize">@dimen/text_size_normal</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:backgroundTint">@color/button_show_all</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+    </style>
+
+    <!-- Style Tambahan: Tombol Sembunyikan Semua -->
+    <style name="StyleButtonHideAll">
+        <item name="android:textColor">@color/text_light</item>
+        <item name="android:textSize">@dimen/text_size_normal</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:backgroundTint">@color/button_hide_all</item>
+        <item name="android:minHeight">@dimen/button_height</item>
+    </style>
+</resources>

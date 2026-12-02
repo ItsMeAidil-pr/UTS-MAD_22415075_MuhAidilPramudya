@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Nama Aplikasi -->
+    <string name="app_name">MrPotato</string>
+
+    <!-- Identitas Mahasiswa -->
+    <string name="nama_mahasiswa">Muh Aidil Pramudya</string>
+    <string name="nim_mahasiswa">22415075</string>
+
+    <!-- Label CheckBox Bagian Tubuh dan Aksesoris -->
+    <string name="label_hat">Topi</string>
+    <string name="label_eyebrows">Alis</string>
+    <string name="label_nose">Hidung</string>
+    <string name="label_ears">Telinga</string>
+    <string name="label_arms">Tangan</string>
+    <string name="label_mouth">Mulut</string>
+    <string name="label_eyes">Mata</string>
+    <string name="label_mustache">Kumis</string>
+    <string name="label_glasses">Kacamata</string>
+    <string name="label_shoes">Sepatu</string>
+
+    <!-- Label Tombol Bonus -->
+    <string name="btn_show_all">Tampilkan Semua</string>
+    <string name="btn_hide_all">Sembunyikan Semua</string>
+
+    <!-- Format Pesan Toast -->
+    <string name="toast_part_shown">%s ditampilkan</string>
+    <string name="toast_part_hidden">%s disembunyikan</string>
+    <string name="toast_show_all">Semua bagian ditampilkan</string>
+    <string name="toast_hide_all">Semua bagian disembunyikan</string>
+
+    <!-- Content Description untuk Aksesibilitas -->
+    <string name="desc_profil">Foto Profil Mahasiswa</string>
+    <string name="desc_body">Tubuh Potato</string>
+    <string name="desc_ears">Telinga</string>
+    <string name="desc_arms">Tangan</string>
+    <string name="desc_shoes">Sepatu</string>
+    <string name="desc_eyes">Mata</string>
+    <string name="desc_mouth">Mulut</string>
+    <string name="desc_eyebrows">Alis</string>
+    <string name="desc_mustache">Kumis</string>
+    <string name="desc_nose">Hidung</string>
+    <string name="desc_glasses">Kacamata</string>
+    <string name="desc_hat">Topi</string>
+</resources>

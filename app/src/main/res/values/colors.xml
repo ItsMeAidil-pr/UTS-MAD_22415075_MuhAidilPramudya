@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Palet Warna Utama Tema Aplikasi -->
+    <color name="primary">#5D4037</color>
+    <color name="primary_dark">#3E2723</color>
+    <color name="primary_light">#8D6E63</color>
+    <color name="accent">#FF8F00</color>
+
+    <!-- Warna Latar Belakang dan Kartu -->
+    <color name="background_app">#F5F2EB</color>
+    <color name="card_background">#FFFFFF</color>
+    <color name="card_stroke">#D7CCC8</color>
+
+    <!-- Warna Teks -->
+    <color name="text_primary">#212121</color>
+    <color name="text_secondary">#5D4037</color>
+    <color name="text_light">#FFFFFF</color>
+
+    <!-- Warna Tombol Bonus -->
+    <color name="button_show_all">#2E7D32</color>
+    <color name="button_hide_all">#C62828</color>
+
+    <!-- Warna Kontrol -->
+    <color name="checkbox_tint">#5D4037</color>
+</resources>
