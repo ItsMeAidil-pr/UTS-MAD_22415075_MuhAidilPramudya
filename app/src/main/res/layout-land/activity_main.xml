@@ -1,0 +1,322 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="horizontal"
+    android:background="@color/background_app"
+    android:padding="@dimen/spacing_normal"
+    android:gravity="center"
+    android:baselineAligned="false"
+    tools:context=".MainActivity">
+
+    <!-- Area Kiri: Identitas Mahasiswa & Karakter MrPotato -->
+    <LinearLayout
+        android:layout_width="@dimen/zero_dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:orientation="vertical"
+        android:gravity="center"
+        android:padding="@dimen/spacing_small">
+
+        <!-- Nested LinearLayout Identitas Mahasiswa -->
+        <LinearLayout
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:orientation="horizontal"
+            android:gravity="center_vertical"
+            android:padding="@dimen/spacing_small"
+            android:layout_marginBottom="@dimen/spacing_small">
+
+            <ImageView
+                android:id="@+id/imgProfil"
+                android:layout_width="@dimen/profile_image_size"
+                android:layout_height="@dimen/profile_image_size"
+                android:src="@drawable/fotoprofil"
+                android:contentDescription="@string/desc_profil"
+                android:layout_marginEnd="@dimen/spacing_medium" />
+
+            <LinearLayout
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tvNama"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/nama_mahasiswa"
+                    style="@style/StyleIdentityText" />
+
+                <TextView
+                    android:id="@+id/tvNim"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="@string/nim_mahasiswa"
+                    style="@style/StyleIdentitySubtext" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <!-- FrameLayout Karakter MrPotato (Menumpuk 11 ImageView secara presisi) -->
+        <FrameLayout
+            android:layout_width="@dimen/character_frame_width"
+            android:layout_height="@dimen/zero_dp"
+            android:layout_weight="1"
+            android:layout_gravity="center">
+
+            <!-- 1. Tubuh Potato (Selalu tampil, tanpa CheckBox) -->
+            <ImageView
+                android:id="@+id/imgBody"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/body"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/desc_body"
+                android:visibility="visible" />
+
+            <!-- 2. Telinga -->
+            <ImageView
+                android:id="@+id/imgEars"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/ears"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/desc_ears"
+                android:visibility="visible" />
+
+            <!-- 3. Tangan -->
+            <ImageView
+                android:id="@+id/imgArms"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/arms"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/desc_arms"
+                android:visibility="visible" />
+
+            <!-- 4. Sepatu -->
+            <ImageView
+                android:id="@+id/imgShoes"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/shoes"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/desc_shoes"
+                android:visibility="visible" />
+
+            <!-- 5. Mata -->
+            <ImageView
+                android:id="@+id/imgEyes"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/eyes"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/desc_eyes"
+                android:visibility="visible" />
+
+            <!-- 6. Mulut -->
+            <ImageView
+                android:id="@+id/imgMouth"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/mouth"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/desc_mouth"
+                android:visibility="visible" />
+
+            <!-- 7. Alis -->
+            <ImageView
+                android:id="@+id/imgEyebrows"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/eyebrows"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/desc_eyebrows"
+                android:visibility="visible" />
+
+            <!-- 8. Kumis -->
+            <ImageView
+                android:id="@+id/imgMustache"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/mustache"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/desc_mustache"
+                android:visibility="visible" />
+
+            <!-- 9. Hidung -->
+            <ImageView
+                android:id="@+id/imgNose"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/nose"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/desc_nose"
+                android:visibility="visible" />
+
+            <!-- 10. Kacamata -->
+            <ImageView
+                android:id="@+id/imgGlasses"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/glasses"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/desc_glasses"
+                android:visibility="visible" />
+
+            <!-- 11. Topi -->
+            <ImageView
+                android:id="@+id/imgHat"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:src="@drawable/hat"
+                android:scaleType="fitCenter"
+                android:contentDescription="@string/desc_hat"
+                android:visibility="visible" />
+        </FrameLayout>
+    </LinearLayout>
+
+    <!-- Area Kanan: Kontrol CheckBox & Tombol Bonus -->
+    <ScrollView
+        android:layout_width="@dimen/zero_dp"
+        android:layout_height="match_parent"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:padding="@dimen/spacing_small">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center">
+
+            <!-- Container 10 CheckBox dalam 2 Kolom -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal"
+                android:baselineAligned="false">
+
+                <!-- Kolom 1 (cbHat, cbEyebrows, cbNose, cbEars, cbArms) -->
+                <LinearLayout
+                    android:layout_width="@dimen/zero_dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <CheckBox
+                        android:id="@+id/cbHat"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_hat"
+                        android:checked="true"
+                        style="@style/StyleCheckBox" />
+
+                    <CheckBox
+                        android:id="@+id/cbEyebrows"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_eyebrows"
+                        android:checked="true"
+                        style="@style/StyleCheckBox" />
+
+                    <CheckBox
+                        android:id="@+id/cbNose"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_nose"
+                        android:checked="true"
+                        style="@style/StyleCheckBox" />
+
+                    <CheckBox
+                        android:id="@+id/cbEars"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_ears"
+                        android:checked="true"
+                        style="@style/StyleCheckBox" />
+
+                    <CheckBox
+                        android:id="@+id/cbArms"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_arms"
+                        android:checked="true"
+                        style="@style/StyleCheckBox" />
+                </LinearLayout>
+
+                <!-- Kolom 2 (cbMouth, cbEyes, cbMustache, cbGlasses, cbShoes) -->
+                <LinearLayout
+                    android:layout_width="@dimen/zero_dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <CheckBox
+                        android:id="@+id/cbMouth"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_mouth"
+                        android:checked="true"
+                        style="@style/StyleCheckBox" />
+
+                    <CheckBox
+                        android:id="@+id/cbEyes"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_eyes"
+                        android:checked="true"
+                        style="@style/StyleCheckBox" />
+
+                    <CheckBox
+                        android:id="@+id/cbMustache"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_mustache"
+                        android:checked="true"
+                        style="@style/StyleCheckBox" />
+
+                    <CheckBox
+                        android:id="@+id/cbGlasses"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_glasses"
+                        android:checked="true"
+                        style="@style/StyleCheckBox" />
+
+                    <CheckBox
+                        android:id="@+id/cbShoes"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="@string/label_shoes"
+                        android:checked="true"
+                        style="@style/StyleCheckBox" />
+                </LinearLayout>
+            </LinearLayout>
+
+            <!-- Container 2 Tombol Bonus -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:layout_marginTop="@dimen/spacing_medium">
+
+                <Button
+                    android:id="@+id/btnShowAll"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/btn_show_all"
+                    android:layout_marginBottom="@dimen/spacing_small"
+                    style="@style/StyleButtonShowAll" />
+
+                <Button
+                    android:id="@+id/btnHideAll"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:text="@string/btn_hide_all"
+                    style="@style/StyleButtonHideAll" />
+            </LinearLayout>
+        </LinearLayout>
+    </ScrollView>
+</LinearLayout>
